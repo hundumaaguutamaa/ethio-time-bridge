@@ -1,0 +1,1 @@
+This project aims to develop a calendar conversion tool that supports conversions between the Ethiopian calendar and other standard calendars (e.g., Gregorian). It will also integrate Ethiopian local time functionality. The initial phase will focus on creating the user interface and user experience for these features.
